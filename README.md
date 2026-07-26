@@ -1,16 +1,43 @@
-## Hi there 👋
+## Hi, I'm Dhrubo Sarker Avroo
 
-<!--
-**dhrubosarkera-collab/dhrubosarkera-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- AI Developer
+- Cybersecurity Enthusiast
+- Full Stack Web Developer
 
-Here are some ideas to get you started:
+🇧🇩 Bangladesh
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# About Me
+
+- Class 9 Science Student
+- Learning Artificial Intelligence
+- Learning Full Stack Development
+- Passionate about Cybersecurity
+-  Building Modern Web Applications
+
+# Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Next.js
+- Tailwind CSS
+- Python
+- Git
+- GitHub
+
+# Current Projects
+
+- AI Study Assistant
+- DXA CodeX
+- Portfolio Website
+
+# Contact
+
+📧 official.dxacodex@gmail.com
+
+🌐 Website (Portfolio)
+https://dhrubo-dev.netlify.app/
+
+GitHub
+https://github.com/dhrubosarkera-collab
