@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D5616AQFhMEdHxUjGpQ/profile-displaybackgroundimage-shrink_350_1400/B56Z8mcVs7KUAU-/0/1783056391248?e=1786579200&v=beta&t=nxWQ2uGbI04mzGVoPX9oQfbsgkv5ADjdxOvbmQaSa3Y" alt="Banner" width="100%" />
-</p>
-
-<h1 align="center">Hi 👋, I'm Dhrubo Sarker Avroo</h1>
+<h1 align="center">Hi, I'm Dhrubo Sarker Avroo</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=AI+Developer;Full+Stack+Developer;Cybersecurity+Enthusiast;Welcome+to+my+GitHub!" />
